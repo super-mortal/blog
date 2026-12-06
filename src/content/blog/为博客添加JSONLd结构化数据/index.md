@@ -6,6 +6,7 @@ slug: 'wei-bo-ke-tian-jia-json-ld-jie-gou-hua-shu-ju'
 tags:
   - 建站
   - SEO
+  - Astro
 language: '中文'
 category: 教程
 ---

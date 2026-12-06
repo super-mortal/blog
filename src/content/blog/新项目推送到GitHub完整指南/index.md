@@ -7,12 +7,12 @@ tags:
   - GitHub
   - Git
 language: '中文'
-category: 总结
+category: 教程
 ---
 
 ## 一\.绑定电脑
 
-```Markdown
+```markdown
 # 配置全局用户名（和你的 GitHub 用户名一致）
 git config --global user.name "你的GitHub用户名"
 
@@ -26,13 +26,13 @@ git config --global user.email "你的GitHub邮箱"
 
 执行下面这条命令，**一路回车，不要输入任何密码**
 
-```Bash
+```bash
 ssh-keygen -t ed25519 -C "你的GitHub注册邮箱"
 ```
 
 ### 第二步：复制公钥内容
 
-```Bash
+```bash
 type C:\Users\你的电脑用户名\.ssh\id_ed25519.pub
 ```
 
@@ -56,7 +56,7 @@ type C:\Users\你的电脑用户名\.ssh\id_ed25519.pub
 
 ### 第四步：测试连接是否成功
 
-```Markdown
+```markdown
 ssh -T git@github.com
 # 如果出现：Hi xxx! You've successfully authenticated...
 # ✅ **说明 SSH 配置 100% 成功！**
@@ -74,7 +74,7 @@ ssh -T git@github.com
 
 打开终端
 
-```Bash
+```bash
 git --version
 ```
 
@@ -94,14 +94,14 @@ git --version
 
 ### 步骤 1：初始化 Git
 
-```Markdown
+```markdown
 # 项目根目录初始化 git 仓库（这会在文件夹里创建一个 .git 隐藏文件夹）
 git init
 ```
 
 ### 步骤 2：添加文件到暂存区
 
-```Markdown
+```markdown
 # 添加所有文件到暂存区（. 代表当前目录所有文件）
 git add .
 
@@ -111,7 +111,7 @@ git add README.md
 
 ### 步骤 3：提交暂存区的文件
 
-```Markdown
+```markdown
 # 提交文件，-m 后面是提交说明（必须写，描述这次提交的内容）
 git commit -m "initial commit: 初始化项目，添加基础代码"
 ```
@@ -120,7 +120,7 @@ git commit -m "initial commit: 初始化项目，添加基础代码"
 
 回到 GitHub 的新仓库页面，复制仓库的 HTTPS/SSH 地址（推荐用 SSH），然后执行：
 
-```Markdown
+```markdown
 # 关联远程仓库（替换成实际的仓库地址）
 
 # HTTPS 方式：
@@ -132,7 +132,7 @@ git remote add origin git@github.com:你的用户名/仓库名.git
 
 ### 步骤 5：推送到 GitHub 仓库
 
-```Markdown
+```markdown
 # 把本地 master/main 分支推送到远程 origin 仓库，并设置默认上游分支
 
 # 如果 GitHub 仓库默认分支是 main（直接推送）
@@ -191,7 +191,7 @@ git push -u origin main
 
 ### 4\. 常用 Git 分支命令
 
-```Bash
+```bash
 # 查看所有分支
 git branch
 
@@ -219,7 +219,7 @@ git push -u origin 新分支名
 
 ### 常用命令速查
 
-```Bash
+```bash
 # 初始化仓库
 git init
 
@@ -248,7 +248,7 @@ git remote -v
 
 ### 完整示例（从零开始）
 
-```Bash
+```bash
 # 1. 进入项目目录
 
 # 2. 初始化 Git

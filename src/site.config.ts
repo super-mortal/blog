@@ -195,11 +195,14 @@ export const filingName = '学习笔记'
 export const footerAuthor = {
   /** 页脚显示的名字 */
   name: 'super-mortal',
-  /** 点击跳转的地址；留空字符串 '' 则只显示文字、不带链接 */
-  link: 'https://qm.qq.com/q/SDfOQZLLYy'
+  /**
+   * 点击跳转的地址；留空字符串 '' 则只显示文字、不带链接
+   *
+   * 2026-12-06 改为站内 /about：原先指向 QQ 群（qm.qq.com），个人备案站点外链引流
+   * 在管局核查时是高频问询点，改回站内页规避。
+   */
+  link: '/about'
 }
 
 const config = { ...theme, integ } as Config
 export default config
-
-

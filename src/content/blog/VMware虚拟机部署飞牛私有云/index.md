@@ -7,7 +7,7 @@ tags:
   - NAS
   - 虚拟机
 language: '中文'
-category: 总结
+category: 教程
 ---
 
 ## 一.下载所需文件

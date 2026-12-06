@@ -1,9 +1,9 @@
 ---
-import {Timeline} from 'astro-pure/user'
+import { Timeline } from 'astro-pure/user'
 import PageLayout from '@/layouts/CommonPage.astro'
 
 const headings = [
-  { depth: 2, slug: 'hobbies', text: '目标' },
+  { depth: 2, slug: 'goals', text: '目标' },
   { depth: 2, slug: 'about-blog', text: '关于博客' }
 ]
 ---
@@ -11,17 +11,17 @@ const headings = [
 <PageLayout title='About' {headings}>
   <p>全栈开发者 / AI Agent 实践者</p>
   <p>
-    你好，我是 Mortal，来自广东湛江，现于广州求学。我是一名实战驱动的全栈开发者，长期深耕 AI 应用、Node.js /
-    Vue 全栈开发、VPS 基础设施与网络安全，能从需求拆解、编码实现到部署上线全程落地，注重系统稳定性与可观测性。<br
-    />
+    你好，我是 Mortal，来自广东湛江，现于广州求学。我是一名实战驱动的全栈开发者，长期深耕 AI
+    应用、Node.js / Vue 全栈开发、VPS
+    基础设施与网络安全，能从需求拆解、编码实现到部署上线全程落地，注重系统稳定性与可观测性。<br />
     当前我主要关注 AI Agent、MCP 生态、大模型编程与知识库应用等热门方向，习惯把新想法快速做成可运行的项目，再沉淀为开源仓库、教程与方法论。<br
     />
-    除写代码外，我也喜欢研究如何让 AI 真正进入日常工作流——比如搭建带个人知识库的智能助手、自动化工作流，以及让 Agent
-    可靠地处理真实任务。未来会继续在 AI 与基础设施融合的方向上精进，保持探索与输出。
+    除写代码外，我也喜欢研究如何让 AI 真正进入日常工作流——比如搭建带个人知识库的智能助手、自动化工作流，以及让
+    Agent 可靠地处理真实任务。未来会继续在 AI 与基础设施融合的方向上精进，保持探索与输出。
   </p>
 
   {/* general-talk */}
-  <h2 id='hobbies'>目标</h2>
+  <h2 id='goals'>目标</h2>
   <ul>
     <li>
       <b>技术纵深：</b>从「能跑起来」走向「跑得稳」——性能、架构与故障演练，而不只是把功能写完。
@@ -57,14 +57,11 @@ const headings = [
       }
     ]}
   />
-  <p>网站的顺畅运营和个性化定制也依赖于资源和 以下优秀项目/服务提供商提供技术支持：</p>
+  <p>网站的顺畅运营和个性化定制也依赖于以下优秀项目/服务提供商：</p>
   <ul>
     <li>
-      框架和主题: <a
-        href='https://astro.build/'
-        target='_blank'
-        rel='noopener noreferrer'>Astro</a
-      > + <a
+      框架与主题: <a href='https://astro.build/' target='_blank' rel='noopener noreferrer'>Astro</a> +
+      <a
         href='https://github.com/cworld1/astro-theme-pure'
         target='_blank'
         rel='noopener noreferrer'>Astro Theme Pure</a
@@ -76,6 +73,19 @@ const headings = [
         target='_blank'
         rel='noopener noreferrer'>腾讯云 EdgeOne</a
       >
+    </li>
+    <li>
+      站内能力: <a href='https://pagefind.app/' target='_blank' rel='noopener noreferrer'
+        >Pagefind</a
+      > 全文搜索 + <a href='https://katex.org/' target='_blank' rel='noopener noreferrer'>KaTeX</a> 公式与
+      <a href='https://shiki.style/' target='_blank' rel='noopener noreferrer'>Shiki</a> 代码高亮
+    </li>
+    <li>
+      资源与接口: <a href='https://hitokoto.cn/' target='_blank' rel='noopener noreferrer'
+        >一言 Hitokoto</a
+      > 随机语句、<a href='https://www.fontshare.com/' target='_blank' rel='noopener noreferrer'
+        >Fontshare</a
+      > 字体
     </li>
   </ul>
 </PageLayout>

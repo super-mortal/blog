@@ -6,9 +6,8 @@ publishDate: 2026-09-20
 tags:
   - AI
   - 开源项目
-  - Skill
 language: '中文'
-category: 教程
+category: 项目
 ---
 
 > **一句话结论**：我把「多智能体协同开发」封装成了一个开箱即用的 AI Skill —— 加载后 AI 会按「计划 → 开发 → 测试 → 修正」的工程化流程干活，主智能体只调度不写码，修 bug 靠 resume 同 ID 保住上下文。已开源（MIT），也在腾讯 SkillHub 发布了。

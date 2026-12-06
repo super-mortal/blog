@@ -6,7 +6,6 @@ publishDate: 2026-09-27
 tags:
   - Windows
   - PowerShell
-  - 终端
 language: '中文'
 category: 教程
 ---

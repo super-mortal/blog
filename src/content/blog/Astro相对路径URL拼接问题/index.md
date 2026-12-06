@@ -7,7 +7,7 @@ tags:
   - Astro
   - 建站
 language: '中文'
-category: 知识点
+category: 原理
 ---
 
 ## 一.问题发现

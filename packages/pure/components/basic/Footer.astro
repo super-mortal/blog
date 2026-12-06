@@ -6,6 +6,9 @@ import {footerAuthor, icp} from '../../../../src/site.config'
 const footerConf = config.footer
 
 const footerLink1 = footerConf.links?.filter(({ pos }) => pos === 1) || []
+
+/** 署名链接为外链时才新开标签页；站内路径（如 /about）保持当前页跳转 */
+const authorExternal = /^https?:\/\//.test(footerAuthor.link || '')
 ---
 
 <footer class='mx-auto mb-5 mt-16 w-full'>
@@ -57,7 +60,11 @@ const footerLink1 = footerConf.links?.filter(({ pos }) => pos === 1) || []
           {config.footer.year}
           {
             footerAuthor.link ? (
-              <a href={footerAuthor.link} target='_blank' rel='noopener noreferrer'>
+              <a
+                href={footerAuthor.link}
+                target={authorExternal ? '_blank' : undefined}
+                rel={authorExternal ? 'noopener noreferrer' : undefined}
+              >
                 {footerAuthor.name}
               </a>
             ) : (

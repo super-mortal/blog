@@ -5,7 +5,6 @@ description: 'Markdown 十一个基础常用语法，让我们专注内容而不
 slug: 'markdown-ji-chu-yu-fa'
 tags:
   - Markdown
-  - 写作
 language: '中文'
 category: 教程
 ---
@@ -160,20 +159,6 @@ function hello() {
 - `|:---|` 左对齐
 - `|:---:|` 居中
 - `|---:|` 右对齐
-
-## 十一. 嵌入视频
-
-### YouTube
-
-```markdown
-<iframe width="560" height="315" src="https://www.youtube.com/embed/视频ID" frameborder="0" allowfullscreen></iframe>
-```
-
-### Bilibili
-
-```markdown
-<iframe src="//player.bilibili.com/player.html?bvid=BV号&page=1" width="560" height="315" frameborder="0" allowfullscreen></iframe>
-```
 
 ## 快速参考
 
